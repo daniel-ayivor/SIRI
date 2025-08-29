@@ -1,0 +1,58 @@
+[
+    {
+      "id": 1,
+      "title": "Sunrise Vibes",
+      "artist": "DJ Aurora",
+      "genre": "House",
+      "bpm": 128,
+      "duration": "03:45",
+      "release_date": "2023-01-15",
+      "album": "Morning Beats",
+      "popularity": 85
+    },
+    {
+      "id": 2,
+      "title": "Nightfall Groove",
+      "artist": "Echo Nights",
+      "genre": "Techno",
+      "bpm": 132,
+      "duration": "04:20",
+      "release_date": "2023-02-10",
+      "album": "After Hours",
+      "popularity": 90
+    },
+    {
+      "id": 3,
+      "title": "Chill Horizon",
+      "artist": "Skyline Dreams",
+      "genre": "Ambient",
+      "bpm": 80,
+      "duration": "05:10",
+      "release_date": "2022-10-05",
+      "album": "Peaceful Nights",
+      "popularity": 72
+    },
+    {
+      "id": 4,
+      "title": "Rhythm of the Heart",
+      "artist": "Pulse Makers",
+      "genre": "Pop",
+      "bpm": 100,
+      "duration": "03:30",
+      "release_date": "2023-03-22",
+      "album": "Heartbeat",
+      "popularity": 95
+    },
+    {
+      "id": 5,
+      "title": "Funk It Up",
+      "artist": "Groove Lords",
+      "genre": "Funk",
+      "bpm": 115,
+      "duration": "04:00",
+      "release_date": "2021-07-18",
+      "album": "Funky Times",
+      "popularity": 88
+    }
+  ]
+  
